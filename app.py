@@ -18,8 +18,8 @@ def get_db_connection():
     #Função para estabelecer conexão com o banco de dados SQL Server
     return pyodbc.connect(
         'DRIVER={SQL Server};'
-        'SERVER=localhost\\SQLEXPRESS;'  # Substitua pelo nome do seu servidor e instância
-        'DATABASE=CadastroLogin;'  # Substitua pelo nome do seu banco de dados
+        'SERVER=;'  # Substitua pelo nome do seu servidor e instância
+        'DATABASE=;'  # Substitua pelo nome do seu banco de dados
         'Trusted_Connection=yes;'
     )
 #Função para validar o formato do email usando expressões regulares
