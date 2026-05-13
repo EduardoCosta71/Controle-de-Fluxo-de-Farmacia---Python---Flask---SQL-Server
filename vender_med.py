@@ -9,8 +9,8 @@ import pyodbc #biblioteca para conexao com o SQL SERVER
 def get_db_connection():
     return pyodbc.connect(
         'DRIVER={SQL Server};'
-        'SERVER=localhost\\SQLEXPRESS;'  # Substitua pelo nome do seu servidor e instância
-        'DATABASE=CadastroLogin;'  # Substitua pelo nome do seu banco de dados
+        'SERVER=;'  # Substitua pelo nome do seu servidor e instância
+        'DATABASE=;'  # Substitua pelo nome do seu banco de dados
         'Trusted_Connection=yes;'
     )
 
