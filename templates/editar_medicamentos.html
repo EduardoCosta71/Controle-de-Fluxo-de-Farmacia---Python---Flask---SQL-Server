@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Editar Medicamento</title>
+</head>
+<body>
+    <div class="container6">
+
+        <h1>Editar Medicamento</h1>
+        <form method="POST" action="{{ url_for('atualizar_medicamento', id=remedio[0]) }}">
+    
+            <label for="nome">Novo nome do Medicamento:</label>
+            <input type="text" id="nome" name="nome" value="{{ remedio[1] }}" required>
+            <label for="preco">Novo preço:</label>
+            <input type="number" id="preco" name="preco" step="0.01" value="{{ remedio[3] }}" required>
+            <label for="descricao">Nova descrição:</label>
+            <input type="text" id="descricao" name="descricao" value="{{ remedio[2] }}" required>
+            <label for="quantidade">Nova quantidade:</label>
+            <input type="number" id="quantidade" name="quantidade" value="{{ remedio[4] }}" required>
+            <label for="validade">Nova validade:</label>
+            <input type="date" id="validade" name="validade" value="{{ remedio[5] }}" required>
+            <button type="submit" class="btn-cadastrar">Editar</button>
+
+        </form>
+
+            </a>
+            <a href="/listar_medicamentos">
+                <button class="btn-voltar2">Cancelar</button>
+            </a>
+    </div>
+        
+</body>
+</html>

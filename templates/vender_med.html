@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Vender Medicamento</title>
+</head>
+<body>
+    
+    <div class="container7">
+        <h1>Vender Medicamento</h1>
+        <form method="POST" action="{{ url_for('vender_med') }}">
+            <label for="nome">Nome do Medicamento:</label>
+            <input type="text" id="nome" name="nome" required>
+            <br><br>
+            <label for="quantidade_vendida">Quantidade Vendida:</label>
+            <input type="number" id="quantidade_vendida" name="quantidade_vendida" required>
+            <br><br>
+            <label for="valor">Valor Unitário:</label>
+            <input type="number" id="valor" name="valor" step="0.01"  required>
+            
+            <div class="total">
+            {% if total %}
+            <h3>Venda Realizada</h3>
+
+            <p>Produto: {{ nome }}</p>
+            <p>Quantidade Vendida: {{ quantidade_vendida }}</p>
+            <p>Valor Unitário: {{ valor }}</p>
+            <p>Total da Venda: {{ total }}</p>
+                {% endif %}
+    
+                {% if erro %}
+                    <p class="erro">{{ erro }}</p>
+            {% endif %}
+        
+             {% if mensagem %}
+                <p class="mensagem">{{ mensagem }}</p>
+            {% endif %}
+
+            </div>
+
+            <br><br>
+
+            <button class="confirmar" type="submit">Confirmar Venda</button>
+           
+        </form>
+    
+         <a href="/dashboard">
+            <button class="btn-voltar">Voltar para Dashboard</button>
+    </div>
+
+</body>
+</html>

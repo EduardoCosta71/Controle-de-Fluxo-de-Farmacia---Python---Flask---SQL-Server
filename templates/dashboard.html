@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Dashboard</title>
+</head>
+<body>
+    <div class="container3">
+        <h1>Dashboard</h1>
+
+            <a href="cadastrar_medicamento">
+                <button type="submit" class="btn-cadastrar">Cadastrar Medicamento</button>
+            </a>
+
+            <a href="listar_medicamentos">
+                <button class="btn-listar">Ver lista de medicamentos</button>
+            </a>
+
+            <a href="/vender_med">
+                <button class="btn-vender">Vender Medicamento</button>
+            </a>
+
+            <a href="/listar_vendas">
+                <button class="btn-historico">Histórico de Vendas</button>
+            </a>
+
+            <a href="/login">
+            <button class="btn-logout">Logout</button>
+            </a>
+
+
+    </div>
+</body>
+</html>

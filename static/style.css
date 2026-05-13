@@ -1,0 +1,545 @@
+body {
+    background: linear-gradient(135deg, #3375b8, #e2e8f0);
+    background-size: cover;
+    background-color: rgb(150, 150, 150);
+    font-family: 'Poopins', sans-serif;
+}
+body::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(161, 111, 111, 0.6);
+    top: 0;
+    left: 0;
+}
+
+
+.container {
+    width: 400px;
+    background: #ffffff;
+    border: none;
+    color: #fff;
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    padding: 12px;
+    box-sizing: border-box;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    }
+
+.container input{
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 13px;
+    box-sizing: border-box;
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    border-bottom: 2px solid #fff;
+    border-radius: 6px;
+    color: #1e293b;
+    font-size: 16px;
+}
+.container input:focus {
+    outline: none;
+    border: 1px solid #3b82f6;
+    border-bottom: 2px solid #fff;
+    background: #ffffff;
+}
+
+.container label {
+    font-size: 14px;
+    color: #475569;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.btn-entrar {
+    margin-bottom: 10px;
+    width: 100%;
+    padding: 12px;
+    background: #3b82f6;
+    border: none;
+    border-radius: 8px;
+    border-bottom: none;
+    color: #fff;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-entrar:hover {
+    background: #fff;
+    transform: scale(1.03);
+    opacity: 0.9;
+    color: #000;
+    transition: 0.3s;
+}
+
+.btn-cadastro {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #3b82f6, #2563eb);
+    border: none;
+    border-radius: 8px;
+    border-bottom: none;
+    font-weight: bold;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn-cadastro:hover {
+    background: #fff;
+    transform: scale(1.03);
+    opacity: 0.9;
+    color: #000;
+    transition: 0.3s;
+}
+
+h1 {
+     font-size: 40px;
+    color: #475569;
+    display: block;
+}
+
+/*** Estilos para a página de cadastro
+*/
+
+.container2 {
+width: 400px;
+    background: #ffffff;
+    border: none;
+    color: #fff;
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    padding: 12px;
+    box-sizing: border-box;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+}
+
+.container2 input{
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 5px;
+    box-sizing: border-box;
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    border-bottom: 2px solid #fff;
+    border-radius: 6px;
+    color: #1e293b;
+    font-size: 15px;
+}
+
+.container2 label {
+    font-size: 14px;
+    color: #475569;
+    margin-bottom: 5px;
+    display: block;
+}
+
+/* Estilos para o dashboard */
+.container3 {
+    height:500px;
+    width: 560px;
+    background: #ffffff;
+    border: none;
+    color: 0 10px 25px rgba(0, 0, 0, 0.1);
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    padding: 12px;
+    box-sizing: border-box;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+}
+
+.btn-cadastrar {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #3b82f6, #2563eb);
+    border: none;
+    border-radius: 8px;
+    border-bottom: none;
+    font-weight: bold;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+}
+.btn-cadastrar:hover {
+    background: #fff;
+    transform: scale(1.03);
+    opacity: 0.9;
+    color: #0026ff;
+    transition: 0.3s;
+}
+.btn-logout {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #3b82f6, #2563eb);
+    border: none;
+    border-radius: 8px;
+    border-bottom: none;
+    font-weight: bold;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.btn-logout:hover {
+    background: #fff;
+    transform: scale(1.03);
+    opacity: 0.9;
+    color: #ff0000;
+    transition: 0.3s;
+}
+
+.btn-listar {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #3b82f6, #2563eb);
+    border: none;
+    border-radius: 8px;
+    border-bottom: none;
+    font-weight: bold;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.btn-listar:hover {
+    background: #fff;
+    transform: scale(1.03);
+    opacity: 0.9;
+    color: #0026ff;
+    transition: 0.3s;
+}
+.btn-vender {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #3b82f6, #2563eb);
+    border: none;
+    border-radius: 8px;
+    border-bottom: none;
+    font-weight: bold;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.btn-vender:hover {
+    background: #fff;
+    transform: scale(1.03);
+    opacity: 0.9;
+    color: #0026ff;
+    transition: 0.3s;
+}
+.btn-historico {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #3b82f6, #2563eb);
+    border: none;
+    border-radius: 8px;
+    border-bottom: none;
+    font-weight: bold;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.btn-historico:hover {
+    background: #fff;
+    transform: scale(1.03);
+    opacity: 0.9;
+    color: #0026ff;
+    transition: 0.3s;
+}
+
+/* Estilos para a página de medicamentos */
+.container4 {
+    margin-top: 5px;
+    width: 1000px;
+    background: #ffffff;
+    border: none;
+    color: 0 10px 25px rgba(0, 0, 0, 0.1);
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    padding: 12px;
+    box-sizing: border-box;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+}
+
+.container4 input{
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 13px;
+    box-sizing: border-box;
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    border-bottom: 2px solid #fff;
+    border-radius: 6px;
+    color: #1e293b;
+    font-size: 16px;
+}
+
+.btn-voltar {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #3b82f6, #2563eb);
+    border: none;
+    border-radius: 8px;
+    border-bottom: none;
+    font-weight: bold;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.btn-voltar:hover {
+    background: #00ff40;
+    transform: scale(1.03);
+    opacity: 0.9;
+    color: #ffffff;
+    transition: 0.3s;
+}
+
+/* Estilos para a página de listagem de medicamentos */
+.container5 {
+    margin-top: 5px;
+    width: 1000px;
+    background: #ffffff;
+    border: none;
+    color: 0 10px 25px rgba(0, 0, 0, 0.1);
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    padding: 12px;
+    box-sizing: border-box;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+}
+.list {
+    margin-bottom: 10px;
+    padding: 10px;
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    color: #1e293b;
+    font-size: 15px;
+    margin-right: 20px;
+    margin-left: -17px;
+}
+
+.Editar-btn {
+    margin-top: 5px;
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #3b82f6, #2563eb);
+    border: none;
+    border-radius: 8px;
+    border-bottom: none;
+    font-weight: bold;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+}
+.Editar-btn:hover {
+    background: #00ff40;
+    transform: scale(1.03);
+    opacity: 0.9;
+    color: #ffffff;
+    transition: 0.3s;
+}
+.Excluir-btn {
+    margin-top: 5px;
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #3b82f6, #2563eb);
+    border: none;
+    border-radius: 8px;
+    border-bottom: none;
+    font-weight: bold;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+}
+.Excluir-btn:hover {
+    background: #ff0000;
+    transform: scale(1.03);
+    opacity: 0.9;
+    color: #fff;
+    transition: 0.3s;
+}
+/* Estilos para os botões de editar e excluir medicamentos */
+.container6 {
+    margin-top: 5px;
+    width: 1000px;
+    background: #ffffff;
+    border: none;
+    color: 0 10px 25px rgba(0, 0, 0, 0.1);
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    padding: 12px;
+    box-sizing: border-box;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+}
+
+.container6 input{
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 13px;
+    box-sizing: border-box;
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    border-bottom: 2px solid #fff;
+    border-radius: 6px;
+    color: #1e293b;
+    font-size: 16px;
+}
+
+.btn-voltar2 {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #3b82f6, #2563eb);
+    border: none;
+    border-radius: 8px;
+    border-bottom: none;
+    font-weight: bold;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.btn-cadastrar :hover{
+    background: #32c206;
+    transform: scale(1.03);
+    opacity: 0.9;
+    color: #ffffff;
+    transition: 0.3s;
+}
+
+.btn-voltar2:hover {
+    background: #ffffff;
+    transform: scale(1.03);
+    opacity: 0.9;
+    color: #ff0000;
+    transition: 0.3s;
+}
+
+
+/* Estilos para a página de venda de medicamentos */
+.container7 {
+    margin-top: 5px;
+    width: 1000px;
+    padding: 40px;
+    background: #ffffff;
+    border: none;
+    color: 0 10px 25px rgba(0, 0, 0, 0.1);
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    padding: 12px;
+    box-sizing: border-box;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+}   
+.container7 input{
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 13px;
+    box-sizing: border-box;
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    border-bottom: 2px solid #fff;
+    border-radius: 6px;
+    color: #1e293b;
+    font-size: 16px;
+}
+ .container7 button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #3b82f6, #2563eb);
+    border: none;
+    border-radius: 8px;
+    border-bottom: none;
+    font-weight: bold;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 10px;
+ }
+
+.confirmar {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #3b82f6, #2563eb);
+    border: none;
+    border-radius: 8px;
+    border-bottom: none;
+    font-weight: bold;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.confirmar:hover {
+    background: #fff;
+    transform: scale(1.03);
+    opacity: 0.9;
+    color: #000;
+    transition: 0.3s;
+}
+
+/* Estilos para a página de listagem de vendas */
+.container8 {
+    margin-top: 5px;
+    width: 1000px;
+    background: #ffffff;
+    border: none;
+    color: 0 10px 25px rgba(0, 0, 0, 0.1);
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    padding: 12px;
+    box-sizing: border-box;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+}
+
+.tabela-vendas {
+    width: 90%;
+    border-collapse: collapse;
+    margin: 30px auto;
+    background-color: white;
+    border-radius: 10%;
+    overflow: hidden;
+}
+.tabela-vendas th {
+    padding: 15px;
+    background-color: #3b82f6;
+    color: white;
+    font-size: 18px;
+}
+.tabela-vendas td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    font-size: 16px;
+}  
+

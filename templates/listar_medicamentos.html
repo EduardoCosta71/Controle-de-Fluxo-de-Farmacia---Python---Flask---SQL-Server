@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Lista de Medicamentos</title>
+</head>
+<body>
+    <div class="container5">
+
+        <h1>Lista de Medicamentos</h1>
+        <ul>
+
+            {% for remedio in remedios %}
+                <li class="list">Nome: {{ remedio[1] }} <br>
+                    Descrição: {{ remedio[2] }} <br>
+                    Preço: {{ remedio[3] }} <br>
+                    Quantidade: {{ remedio[4] }} <br>
+                    Validade: {{ remedio[5] }} <br>
+              
+            <a href="/atualizar_medicamento/{{ remedio[0] }}" >
+            <button class="Editar-btn">Editar remedio</button>
+             
+            <a href="/excluir_medicamento/{{ remedio[0] }}">
+            <button class="Excluir-btn">Excluir remedio</button>
+            </a>
+            </a>
+            
+                </li>
+
+        
+            {% endfor %}
+        </ul>
+       
+         <a href="/dashboard">
+            <button class="btn-voltar">Voltar para Dashboard</button>
+        </a>
+
+      
+       
+
+    </div>
+    
+</body>
+</html>
